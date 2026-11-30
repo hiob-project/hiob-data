@@ -1,0 +1,35 @@
+{
+  "1": {
+    "id": 1,
+    "order": "1.00000000000000000000",
+    "hiob_id": "hiob_targum_0001",
+    "verses": [
+      {
+        "id": 1,
+        "value": "1:1",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "reception": [],
+    "translation": null,
+    "original_aramaic": null
+  },
+  "2": {
+    "id": 2,
+    "order": "2.00000000000000000000",
+    "hiob_id": "hiob_targum_0002",
+    "verses": [],
+    "reception": [],
+    "translation": null,
+    "original_aramaic": null
+  },
+  "3": {
+    "id": 3,
+    "order": "3.00000000000000000000",
+    "hiob_id": "hiob_targum_0003",
+    "verses": [],
+    "reception": [],
+    "translation": "",
+    "original_aramaic": ""
+  }
+}
