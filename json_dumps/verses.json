@@ -3,7 +3,7 @@
     "id": 1,
     "order": "1.00000000000000000000",
     "verse": "1:1",
-    "quote": "אִ֛ישׁ הָיָ֥ה בְאֶֽרֶץ־ע֖וּץ אִיּ֣וֹב שְׁמ֑וֹ וְהָיָ֣ה ׀ הָאִ֣ישׁ הַה֗וּא תָּ֧ם וְיָשָׁ֛ר וִירֵ֥א אֱלֹהִ֖ים וְסָ֥ר מֵרָֽע׃",
+    "Masoretic Text": "אִ֛ישׁ הָיָ֥ה בְאֶֽרֶץ־ע֖וּץ אִיּ֣וֹב שְׁמ֑וֹ וְהָיָ֣ה ׀ הָאִ֣ישׁ הַה֗וּא תָּ֧ם וְיָשָׁ֛ר וִירֵ֥א אֱלֹהִ֖ים וְסָ֥ר מֵרָֽע׃",
     "passages": [
       {
         "id": 4,
@@ -25,7 +25,7 @@
     "id": 2,
     "order": "2.00000000000000000000",
     "verse": "5:2",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 10,
@@ -47,7 +47,7 @@
     "id": 3,
     "order": "3.00000000000000000000",
     "verse": "5:18",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 3,
@@ -69,7 +69,7 @@
     "id": 4,
     "order": "4.00000000000000000000",
     "verse": "6:2",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 9,
@@ -91,7 +91,7 @@
     "id": 5,
     "order": "5.00000000000000000000",
     "verse": "12:23",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 7,
@@ -113,7 +113,7 @@
     "id": 6,
     "order": "6.00000000000000000000",
     "verse": "14:19",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 5,
@@ -145,7 +145,7 @@
     "id": 7,
     "order": "7.00000000000000000000",
     "verse": "16:13",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 6,
@@ -167,7 +167,7 @@
     "id": 8,
     "order": "8.00000000000000000000",
     "verse": "20:6",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 8,
@@ -189,7 +189,7 @@
     "id": 9,
     "order": "9.00000000000000000000",
     "verse": "20:7",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 8,
@@ -211,7 +211,7 @@
     "id": 10,
     "order": "10.00000000000000000000",
     "verse": "34:30",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 1,
@@ -233,7 +233,7 @@
     "id": 11,
     "order": "11.00000000000000000000",
     "verse": "37:23",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 11,
@@ -260,7 +260,7 @@
     "id": 12,
     "order": "12.00000000000000000000",
     "verse": "38:15",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 2,
@@ -287,7 +287,7 @@
     "id": 13,
     "order": "13.00000000000000000000",
     "verse": "42:10",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 6,
@@ -339,7 +339,7 @@
     "id": 36,
     "order": "14.00000000000000000000",
     "verse": "42:12",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 44,
@@ -361,7 +361,7 @@
     "id": 37,
     "order": "15.00000000000000000000",
     "verse": "42:9",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 50,
@@ -383,7 +383,7 @@
     "id": 38,
     "order": "16.00000000000000000000",
     "verse": "42:8",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 50,
@@ -415,7 +415,7 @@
     "id": 39,
     "order": "17.00000000000000000000",
     "verse": "41:26",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 53,
@@ -447,7 +447,7 @@
     "id": 40,
     "order": "18.00000000000000000000",
     "verse": "41:10",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 121,
@@ -469,7 +469,7 @@
     "id": 41,
     "order": "19.00000000000000000000",
     "verse": "41:8",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 57,
@@ -491,7 +491,7 @@
     "id": 42,
     "order": "20.00000000000000000000",
     "verse": "41:4",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 58,
@@ -513,7 +513,7 @@
     "id": 43,
     "order": "21.00000000000000000000",
     "verse": "41:3",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 59,
@@ -560,7 +560,7 @@
     "id": 44,
     "order": "22.00000000000000000000",
     "verse": "40:30",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 65,
@@ -582,7 +582,7 @@
     "id": 45,
     "order": "23.00000000000000000000",
     "verse": "40:27",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 66,
@@ -609,7 +609,7 @@
     "id": 46,
     "order": "24.00000000000000000000",
     "verse": "40:23",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 68,
@@ -651,7 +651,7 @@
     "id": 47,
     "order": "25.00000000000000000000",
     "verse": "40:20",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 71,
@@ -678,7 +678,7 @@
     "id": 48,
     "order": "26.00000000000000000000",
     "verse": "40:19",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 71,
@@ -705,7 +705,7 @@
     "id": 49,
     "order": "27.00000000000000000000",
     "verse": "40:15",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 69,
@@ -727,7 +727,7 @@
     "id": 50,
     "order": "28.00000000000000000000",
     "verse": "40:13",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 73,
@@ -749,7 +749,7 @@
     "id": 51,
     "order": "29.00000000000000000000",
     "verse": "40:10",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 74,
@@ -771,7 +771,7 @@
     "id": 52,
     "order": "30.00000000000000000000",
     "verse": "40:6",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 75,
@@ -793,7 +793,7 @@
     "id": 53,
     "order": "31.00000000000000000000",
     "verse": "40:18",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 72,
@@ -815,7 +815,7 @@
     "id": 54,
     "order": "32.00000000000000000000",
     "verse": "1:3",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0054",
     "canonical_meaning": null,
@@ -831,7 +831,7 @@
     "id": 55,
     "order": "33.00000000000000000000",
     "verse": "1:5",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 234,
@@ -853,7 +853,7 @@
     "id": 56,
     "order": "34.00000000000000000000",
     "verse": "1:6",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 87,
@@ -875,7 +875,7 @@
     "id": 57,
     "order": "35.00000000000000000000",
     "verse": "1:7",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0057",
     "canonical_meaning": null,
@@ -896,7 +896,7 @@
     "id": 58,
     "order": "36.00000000000000000000",
     "verse": "1:8",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 77,
@@ -923,7 +923,7 @@
     "id": 59,
     "order": "37.00000000000000000000",
     "verse": "1:9",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 290,
@@ -945,7 +945,7 @@
     "id": 60,
     "order": "38.00000000000000000000",
     "verse": "1:10",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0060",
     "canonical_meaning": null,
@@ -961,7 +961,7 @@
     "id": 61,
     "order": "39.00000000000000000000",
     "verse": "1:11",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0061",
     "canonical_meaning": null,
@@ -977,7 +977,7 @@
     "id": 62,
     "order": "40.00000000000000000000",
     "verse": "1:14",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0062",
     "canonical_meaning": null,
@@ -993,7 +993,7 @@
     "id": 63,
     "order": "41.00000000000000000000",
     "verse": "1:15",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0063",
     "canonical_meaning": null,
@@ -1009,7 +1009,7 @@
     "id": 64,
     "order": "42.00000000000000000000",
     "verse": "1:16",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0064",
     "canonical_meaning": null,
@@ -1025,7 +1025,7 @@
     "id": 65,
     "order": "43.00000000000000000000",
     "verse": "1:17",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0065",
     "canonical_meaning": null,
@@ -1041,7 +1041,7 @@
     "id": 66,
     "order": "44.00000000000000000000",
     "verse": "1:19",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0066",
     "canonical_meaning": null,
@@ -1057,7 +1057,7 @@
     "id": 67,
     "order": "45.00000000000000000000",
     "verse": "1:21",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 80,
@@ -1094,7 +1094,7 @@
     "id": 69,
     "order": "47.00000000000000000000",
     "verse": "2:3",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 79,
@@ -1116,7 +1116,7 @@
     "id": 71,
     "order": "49.00000000000000000000",
     "verse": "2:4",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 230,
@@ -1138,7 +1138,7 @@
     "id": 72,
     "order": "50.00000000000000000000",
     "verse": "2:6",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0072",
     "canonical_meaning": null,
@@ -1154,7 +1154,7 @@
     "id": 452,
     "order": "50.50000000000000000000",
     "verse": "2:7",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 290,
@@ -1176,7 +1176,7 @@
     "id": 73,
     "order": "51.00000000000000000000",
     "verse": "2:8",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0073",
     "canonical_meaning": null,
@@ -1192,7 +1192,7 @@
     "id": 74,
     "order": "52.00000000000000000000",
     "verse": "2:9",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0074",
     "canonical_meaning": null,
@@ -1208,7 +1208,7 @@
     "id": 75,
     "order": "53.00000000000000000000",
     "verse": "2:10",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 79,
@@ -1230,7 +1230,7 @@
     "id": 76,
     "order": "54.00000000000000000000",
     "verse": "2:11",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0076",
     "canonical_meaning": null,
@@ -1246,7 +1246,7 @@
     "id": 77,
     "order": "55.00000000000000000000",
     "verse": "2:13",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0077",
     "canonical_meaning": null,
@@ -1262,7 +1262,7 @@
     "id": 78,
     "order": "56.00000000000000000000",
     "verse": "3:1",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 82,
@@ -1284,7 +1284,7 @@
     "id": 79,
     "order": "57.00000000000000000000",
     "verse": "3:2",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 82,
@@ -1306,7 +1306,7 @@
     "id": 81,
     "order": "59.00000000000000000000",
     "verse": "3:3",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 82,
@@ -1338,7 +1338,7 @@
     "id": 82,
     "order": "60.00000000000000000000",
     "verse": "3:6",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0082",
     "canonical_meaning": null,
@@ -1354,7 +1354,7 @@
     "id": 83,
     "order": "61.00000000000000000000",
     "verse": "3:9",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0083",
     "canonical_meaning": null,
@@ -1370,7 +1370,7 @@
     "id": 84,
     "order": "62.00000000000000000000",
     "verse": "3:13",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 114,
@@ -1392,7 +1392,7 @@
     "id": 85,
     "order": "63.00000000000000000000",
     "verse": "3:16",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 228,
@@ -1419,7 +1419,7 @@
     "id": 86,
     "order": "64.00000000000000000000",
     "verse": "3:17",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0086",
     "canonical_meaning": null,
@@ -1435,7 +1435,7 @@
     "id": 87,
     "order": "65.00000000000000000000",
     "verse": "3:19",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 227,
@@ -1457,7 +1457,7 @@
     "id": 88,
     "order": "66.00000000000000000000",
     "verse": "3:25",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 83,
@@ -1484,7 +1484,7 @@
     "id": 89,
     "order": "67.00000000000000000000",
     "verse": "3:26",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 84,
@@ -1506,7 +1506,7 @@
     "id": 90,
     "order": "68.00000000000000000000",
     "verse": "4:1",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 82,
@@ -1528,7 +1528,7 @@
     "id": 91,
     "order": "69.00000000000000000000",
     "verse": "4:2",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0091",
     "canonical_meaning": null,
@@ -1544,7 +1544,7 @@
     "id": 92,
     "order": "70.00000000000000000000",
     "verse": "4:3",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0092",
     "canonical_meaning": null,
@@ -1560,7 +1560,7 @@
     "id": 93,
     "order": "71.00000000000000000000",
     "verse": "4:4",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0093",
     "canonical_meaning": null,
@@ -1576,7 +1576,7 @@
     "id": 94,
     "order": "72.00000000000000000000",
     "verse": "4:6",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0094",
     "canonical_meaning": null,
@@ -1592,7 +1592,7 @@
     "id": 95,
     "order": "73.00000000000000000000",
     "verse": "4:7",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0095",
     "canonical_meaning": null,
@@ -1608,7 +1608,7 @@
     "id": 96,
     "order": "74.00000000000000000000",
     "verse": "4:8",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0096",
     "canonical_meaning": null,
@@ -1624,7 +1624,7 @@
     "id": 97,
     "order": "75.00000000000000000000",
     "verse": "4:10",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0097",
     "canonical_meaning": null,
@@ -1640,7 +1640,7 @@
     "id": 98,
     "order": "76.00000000000000000000",
     "verse": "4:11",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0098",
     "canonical_meaning": null,
@@ -1656,7 +1656,7 @@
     "id": 99,
     "order": "77.00000000000000000000",
     "verse": "4:12",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 85,
@@ -1678,7 +1678,7 @@
     "id": 100,
     "order": "78.00000000000000000000",
     "verse": "4:13",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0100",
     "canonical_meaning": null,
@@ -1694,7 +1694,7 @@
     "id": 101,
     "order": "79.00000000000000000000",
     "verse": "4:15",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 86,
@@ -1716,7 +1716,7 @@
     "id": 102,
     "order": "80.00000000000000000000",
     "verse": "4:16",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 86,
@@ -1738,7 +1738,7 @@
     "id": 103,
     "order": "81.00000000000000000000",
     "verse": "4:18",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 79,
@@ -1765,7 +1765,7 @@
     "id": 104,
     "order": "82.00000000000000000000",
     "verse": "4:17",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0104",
     "canonical_meaning": null,
@@ -1781,7 +1781,7 @@
     "id": 105,
     "order": "83.00000000000000000000",
     "verse": "4:20",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0105",
     "canonical_meaning": null,
@@ -1797,7 +1797,7 @@
     "id": 106,
     "order": "84.00000000000000000000",
     "verse": "5:5",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0106",
     "canonical_meaning": null,
@@ -1813,7 +1813,7 @@
     "id": 107,
     "order": "85.00000000000000000000",
     "verse": "5:7",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 225,
@@ -1850,7 +1850,7 @@
     "id": 108,
     "order": "86.00000000000000000000",
     "verse": "5:9",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 224,
@@ -1872,7 +1872,7 @@
     "id": 109,
     "order": "87.00000000000000000000",
     "verse": "5:10",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 224,
@@ -1894,7 +1894,7 @@
     "id": 110,
     "order": "88.00000000000000000000",
     "verse": "5:11",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 223,
@@ -1916,7 +1916,7 @@
     "id": 111,
     "order": "89.00000000000000000000",
     "verse": "5:13",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0111",
     "canonical_meaning": null,
@@ -1932,7 +1932,7 @@
     "id": 112,
     "order": "90.00000000000000000000",
     "verse": "5:23",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0112",
     "canonical_meaning": null,
@@ -1948,7 +1948,7 @@
     "id": 113,
     "order": "91.00000000000000000000",
     "verse": "5:24",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 222,
@@ -1970,7 +1970,7 @@
     "id": 114,
     "order": "92.00000000000000000000",
     "verse": "5:25",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0114",
     "canonical_meaning": null,
@@ -1986,7 +1986,7 @@
     "id": 115,
     "order": "93.00000000000000000000",
     "verse": "6:11",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0115",
     "canonical_meaning": null,
@@ -2002,7 +2002,7 @@
     "id": 116,
     "order": "94.00000000000000000000",
     "verse": "6:12",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0116",
     "canonical_meaning": null,
@@ -2018,7 +2018,7 @@
     "id": 117,
     "order": "95.00000000000000000000",
     "verse": "6:13",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 222,
@@ -2040,7 +2040,7 @@
     "id": 118,
     "order": "96.00000000000000000000",
     "verse": "6:14",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0118",
     "canonical_meaning": null,
@@ -2056,7 +2056,7 @@
     "id": 119,
     "order": "97.00000000000000000000",
     "verse": "6:17",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0119",
     "canonical_meaning": null,
@@ -2072,7 +2072,7 @@
     "id": 120,
     "order": "98.00000000000000000000",
     "verse": "6:18",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0120",
     "canonical_meaning": null,
@@ -2088,7 +2088,7 @@
     "id": 121,
     "order": "99.00000000000000000000",
     "verse": "7:5",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 119,
@@ -2110,7 +2110,7 @@
     "id": 122,
     "order": "100.00000000000000000000",
     "verse": "7:8",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 219,
@@ -2142,7 +2142,7 @@
     "id": 123,
     "order": "101.00000000000000000000",
     "verse": "7:9",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0123",
     "canonical_meaning": null,
@@ -2158,7 +2158,7 @@
     "id": 124,
     "order": "102.00000000000000000000",
     "verse": "7:18",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 218,
@@ -2180,7 +2180,7 @@
     "id": 125,
     "order": "103.00000000000000000000",
     "verse": "7:20",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 87,
@@ -2202,7 +2202,7 @@
     "id": 126,
     "order": "104.00000000000000000000",
     "verse": "8:1",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 82,
@@ -2224,7 +2224,7 @@
     "id": 127,
     "order": "105.00000000000000000000",
     "verse": "8:7",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0127",
     "canonical_meaning": null,
@@ -2240,7 +2240,7 @@
     "id": 128,
     "order": "106.00000000000000000000",
     "verse": "8:8",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0128",
     "canonical_meaning": null,
@@ -2256,7 +2256,7 @@
     "id": 129,
     "order": "107.00000000000000000000",
     "verse": "8:10",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0129",
     "canonical_meaning": null,
@@ -2272,7 +2272,7 @@
     "id": 130,
     "order": "108.00000000000000000000",
     "verse": "8:11",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0130",
     "canonical_meaning": null,
@@ -2288,7 +2288,7 @@
     "id": 131,
     "order": "109.00000000000000000000",
     "verse": "8:13",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0131",
     "canonical_meaning": null,
@@ -2304,7 +2304,7 @@
     "id": 132,
     "order": "110.00000000000000000000",
     "verse": "8:16",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 208,
@@ -2326,7 +2326,7 @@
     "id": 133,
     "order": "111.00000000000000000000",
     "verse": "8:20",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0133",
     "canonical_meaning": null,
@@ -2342,7 +2342,7 @@
     "id": 134,
     "order": "112.00000000000000000000",
     "verse": "9:4",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0134",
     "canonical_meaning": null,
@@ -2358,7 +2358,7 @@
     "id": 135,
     "order": "113.00000000000000000000",
     "verse": "9:5",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 88,
@@ -2385,7 +2385,7 @@
     "id": 136,
     "order": "114.00000000000000000000",
     "verse": "9:6",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 217,
@@ -2407,7 +2407,7 @@
     "id": 137,
     "order": "115.00000000000000000000",
     "verse": "9:7",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0137",
     "canonical_meaning": null,
@@ -2423,7 +2423,7 @@
     "id": 138,
     "order": "116.00000000000000000000",
     "verse": "9:8",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 204,
@@ -2445,7 +2445,7 @@
     "id": 139,
     "order": "117.00000000000000000000",
     "verse": "9:10",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 215,
@@ -2467,7 +2467,7 @@
     "id": 140,
     "order": "118.00000000000000000000",
     "verse": "9:17",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 291,
@@ -2499,7 +2499,7 @@
     "id": 141,
     "order": "119.00000000000000000000",
     "verse": "9:22",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0141",
     "canonical_meaning": null,
@@ -2515,7 +2515,7 @@
     "id": 142,
     "order": "120.00000000000000000000",
     "verse": "10:1",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 187,
@@ -2537,7 +2537,7 @@
     "id": 144,
     "order": "122.00000000000000000000",
     "verse": "10:2",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0144",
     "canonical_meaning": null,
@@ -2553,7 +2553,7 @@
     "id": 145,
     "order": "123.00000000000000000000",
     "verse": "10:3",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 187,
@@ -2575,7 +2575,7 @@
     "id": 147,
     "order": "125.00000000000000000000",
     "verse": "10:4",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0147",
     "canonical_meaning": null,
@@ -2591,7 +2591,7 @@
     "id": 148,
     "order": "126.00000000000000000000",
     "verse": "10:8",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 213,
@@ -2613,7 +2613,7 @@
     "id": 149,
     "order": "127.00000000000000000000",
     "verse": "10:9",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 193,
@@ -2635,7 +2635,7 @@
     "id": 150,
     "order": "128.00000000000000000000",
     "verse": "10:10",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 193,
@@ -2662,7 +2662,7 @@
     "id": 151,
     "order": "129.00000000000000000000",
     "verse": "10:11",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 193,
@@ -2689,7 +2689,7 @@
     "id": 152,
     "order": "130.00000000000000000000",
     "verse": "10:12",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 193,
@@ -2711,7 +2711,7 @@
     "id": 153,
     "order": "131.00000000000000000000",
     "verse": "10:15",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 193,
@@ -2733,7 +2733,7 @@
     "id": 154,
     "order": "132.00000000000000000000",
     "verse": "10:22",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 142,
@@ -2755,7 +2755,7 @@
     "id": 155,
     "order": "133.00000000000000000000",
     "verse": "11:1",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0155",
     "canonical_meaning": null,
@@ -2771,7 +2771,7 @@
     "id": 156,
     "order": "134.00000000000000000000",
     "verse": "11:5",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0156",
     "canonical_meaning": null,
@@ -2787,7 +2787,7 @@
     "id": 157,
     "order": "135.00000000000000000000",
     "verse": "11:6",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0157",
     "canonical_meaning": null,
@@ -2803,7 +2803,7 @@
     "id": 158,
     "order": "136.00000000000000000000",
     "verse": "11:7",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 172,
@@ -2830,7 +2830,7 @@
     "id": 159,
     "order": "137.00000000000000000000",
     "verse": "11:8",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 172,
@@ -2857,7 +2857,7 @@
     "id": 160,
     "order": "138.00000000000000000000",
     "verse": "11:9",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 172,
@@ -2899,7 +2899,7 @@
     "id": 161,
     "order": "139.00000000000000000000",
     "verse": "11:11",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 207,
@@ -2921,7 +2921,7 @@
     "id": 162,
     "order": "140.00000000000000000000",
     "verse": "11:20",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 206,
@@ -2943,7 +2943,7 @@
     "id": 163,
     "order": "141.00000000000000000000",
     "verse": "12:3",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0163",
     "canonical_meaning": null,
@@ -2959,7 +2959,7 @@
     "id": 164,
     "order": "142.00000000000000000000",
     "verse": "12:11",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 205,
@@ -2981,7 +2981,7 @@
     "id": 165,
     "order": "143.00000000000000000000",
     "verse": "12:10",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 124,
@@ -3003,7 +3003,7 @@
     "id": 166,
     "order": "144.00000000000000000000",
     "verse": "12:7",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0166",
     "canonical_meaning": null,
@@ -3019,7 +3019,7 @@
     "id": 167,
     "order": "145.00000000000000000000",
     "verse": "12:8",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0167",
     "canonical_meaning": null,
@@ -3035,7 +3035,7 @@
     "id": 168,
     "order": "146.00000000000000000000",
     "verse": "12:9",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0168",
     "canonical_meaning": null,
@@ -3051,7 +3051,7 @@
     "id": 169,
     "order": "147.00000000000000000000",
     "verse": "12:6",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0169",
     "canonical_meaning": null,
@@ -3067,7 +3067,7 @@
     "id": 171,
     "order": "149.00000000000000000000",
     "verse": "12:5",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0171",
     "canonical_meaning": null,
@@ -3083,7 +3083,7 @@
     "id": 172,
     "order": "150.00000000000000000000",
     "verse": "12:12",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0172",
     "canonical_meaning": null,
@@ -3099,7 +3099,7 @@
     "id": 173,
     "order": "151.00000000000000000000",
     "verse": "12:13",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0173",
     "canonical_meaning": null,
@@ -3115,7 +3115,7 @@
     "id": 174,
     "order": "152.00000000000000000000",
     "verse": "12:14",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 286,
@@ -3137,7 +3137,7 @@
     "id": 175,
     "order": "153.00000000000000000000",
     "verse": "12:15",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 204,
@@ -3159,7 +3159,7 @@
     "id": 176,
     "order": "154.00000000000000000000",
     "verse": "12:16",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0176",
     "canonical_meaning": null,
@@ -3175,7 +3175,7 @@
     "id": 177,
     "order": "155.00000000000000000000",
     "verse": "12:18",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0177",
     "canonical_meaning": null,
@@ -3191,7 +3191,7 @@
     "id": 178,
     "order": "156.00000000000000000000",
     "verse": "12:20",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0178",
     "canonical_meaning": null,
@@ -3207,7 +3207,7 @@
     "id": 180,
     "order": "158.00000000000000000000",
     "verse": "12:24",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0180",
     "canonical_meaning": null,
@@ -3223,7 +3223,7 @@
     "id": 182,
     "order": "160.00000000000000000000",
     "verse": "14:5",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 194,
@@ -3245,7 +3245,7 @@
     "id": 183,
     "order": "161.00000000000000000000",
     "verse": "14:4",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0183",
     "canonical_meaning": null,
@@ -3261,7 +3261,7 @@
     "id": 184,
     "order": "162.00000000000000000000",
     "verse": "14:3",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 193,
@@ -3283,7 +3283,7 @@
     "id": 185,
     "order": "163.00000000000000000000",
     "verse": "14:2",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 193,
@@ -3305,7 +3305,7 @@
     "id": 186,
     "order": "164.00000000000000000000",
     "verse": "14:1",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 89,
@@ -3337,7 +3337,7 @@
     "id": 187,
     "order": "165.00000000000000000000",
     "verse": "13:27",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0187",
     "canonical_meaning": null,
@@ -3353,7 +3353,7 @@
     "id": 188,
     "order": "166.00000000000000000000",
     "verse": "13:28",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0188",
     "canonical_meaning": null,
@@ -3369,7 +3369,7 @@
     "id": 189,
     "order": "167.00000000000000000000",
     "verse": "13:23",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 187,
@@ -3391,7 +3391,7 @@
     "id": 190,
     "order": "168.00000000000000000000",
     "verse": "13:20",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 193,
@@ -3413,7 +3413,7 @@
     "id": 191,
     "order": "169.00000000000000000000",
     "verse": "13:16",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 201,
@@ -3435,7 +3435,7 @@
     "id": 192,
     "order": "170.00000000000000000000",
     "verse": "13:15",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 202,
@@ -3457,7 +3457,7 @@
     "id": 193,
     "order": "171.00000000000000000000",
     "verse": "13:12",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0193",
     "canonical_meaning": null,
@@ -3473,7 +3473,7 @@
     "id": 194,
     "order": "172.00000000000000000000",
     "verse": "14:13",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 193,
@@ -3495,7 +3495,7 @@
     "id": 195,
     "order": "173.00000000000000000000",
     "verse": "14:15",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0195",
     "canonical_meaning": null,
@@ -3511,7 +3511,7 @@
     "id": 196,
     "order": "174.00000000000000000000",
     "verse": "14:16",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 192,
@@ -3533,7 +3533,7 @@
     "id": 197,
     "order": "175.00000000000000000000",
     "verse": "14:18",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 191,
@@ -3555,7 +3555,7 @@
     "id": 199,
     "order": "177.00000000000000000000",
     "verse": "14:20",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 190,
@@ -3577,7 +3577,7 @@
     "id": 200,
     "order": "178.00000000000000000000",
     "verse": "14:22",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0200",
     "canonical_meaning": null,
@@ -3593,7 +3593,7 @@
     "id": 201,
     "order": "179.00000000000000000000",
     "verse": "15:2",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0201",
     "canonical_meaning": null,
@@ -3609,7 +3609,7 @@
     "id": 202,
     "order": "180.00000000000000000000",
     "verse": "15:10",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 47,
@@ -3631,7 +3631,7 @@
     "id": 203,
     "order": "181.00000000000000000000",
     "verse": "15:12",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0203",
     "canonical_meaning": null,
@@ -3647,7 +3647,7 @@
     "id": 204,
     "order": "182.00000000000000000000",
     "verse": "15:13",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0204",
     "canonical_meaning": null,
@@ -3663,7 +3663,7 @@
     "id": 205,
     "order": "183.00000000000000000000",
     "verse": "15:15",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 176,
@@ -3690,7 +3690,7 @@
     "id": 209,
     "order": "187.00000000000000000000",
     "verse": "15:19",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0209",
     "canonical_meaning": null,
@@ -3706,7 +3706,7 @@
     "id": 210,
     "order": "188.00000000000000000000",
     "verse": "15:20",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0210",
     "canonical_meaning": null,
@@ -3722,7 +3722,7 @@
     "id": 211,
     "order": "189.00000000000000000000",
     "verse": "15:26",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 92,
@@ -3744,7 +3744,7 @@
     "id": 212,
     "order": "190.00000000000000000000",
     "verse": "15:28",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0212",
     "canonical_meaning": null,
@@ -3760,7 +3760,7 @@
     "id": 213,
     "order": "191.00000000000000000000",
     "verse": "15:29",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0213",
     "canonical_meaning": null,
@@ -3776,7 +3776,7 @@
     "id": 214,
     "order": "192.00000000000000000000",
     "verse": "15:30",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0214",
     "canonical_meaning": null,
@@ -3792,7 +3792,7 @@
     "id": 215,
     "order": "193.00000000000000000000",
     "verse": "15:31",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0215",
     "canonical_meaning": null,
@@ -3808,7 +3808,7 @@
     "id": 216,
     "order": "194.00000000000000000000",
     "verse": "15:32",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0216",
     "canonical_meaning": null,
@@ -3824,7 +3824,7 @@
     "id": 217,
     "order": "195.00000000000000000000",
     "verse": "15:33",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0217",
     "canonical_meaning": null,
@@ -3840,7 +3840,7 @@
     "id": 218,
     "order": "196.00000000000000000000",
     "verse": "15:34",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0218",
     "canonical_meaning": null,
@@ -3856,7 +3856,7 @@
     "id": 219,
     "order": "197.00000000000000000000",
     "verse": "15:35",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0219",
     "canonical_meaning": null,
@@ -3872,7 +3872,7 @@
     "id": 220,
     "order": "198.00000000000000000000",
     "verse": "16:2",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0220",
     "canonical_meaning": null,
@@ -3888,7 +3888,7 @@
     "id": 221,
     "order": "199.00000000000000000000",
     "verse": "16:11",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0221",
     "canonical_meaning": null,
@@ -3904,7 +3904,7 @@
     "id": 222,
     "order": "200.00000000000000000000",
     "verse": "16:12",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 294,
@@ -3926,7 +3926,7 @@
     "id": 224,
     "order": "202.00000000000000000000",
     "verse": "16:17",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 187,
@@ -3948,7 +3948,7 @@
     "id": 225,
     "order": "203.00000000000000000000",
     "verse": "16:18",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 187,
@@ -3970,7 +3970,7 @@
     "id": 226,
     "order": "204.00000000000000000000",
     "verse": "16:19",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0226",
     "canonical_meaning": null,
@@ -3986,7 +3986,7 @@
     "id": 227,
     "order": "205.00000000000000000000",
     "verse": "17:3",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 186,
@@ -4008,7 +4008,7 @@
     "id": 228,
     "order": "206.00000000000000000000",
     "verse": "18:10",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0228",
     "canonical_meaning": null,
@@ -4024,7 +4024,7 @@
     "id": 229,
     "order": "207.00000000000000000000",
     "verse": "18:13",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0229",
     "canonical_meaning": null,
@@ -4040,7 +4040,7 @@
     "id": 230,
     "order": "208.00000000000000000000",
     "verse": "18:17",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0230",
     "canonical_meaning": null,
@@ -4056,7 +4056,7 @@
     "id": 231,
     "order": "209.00000000000000000000",
     "verse": "18:18",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0231",
     "canonical_meaning": null,
@@ -4072,7 +4072,7 @@
     "id": 232,
     "order": "210.00000000000000000000",
     "verse": "19:4",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 185,
@@ -4094,7 +4094,7 @@
     "id": 233,
     "order": "211.00000000000000000000",
     "verse": "19:13",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0233",
     "canonical_meaning": null,
@@ -4110,7 +4110,7 @@
     "id": 234,
     "order": "212.00000000000000000000",
     "verse": "19:21",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0234",
     "canonical_meaning": null,
@@ -4126,7 +4126,7 @@
     "id": 235,
     "order": "213.00000000000000000000",
     "verse": "19:29",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0235",
     "canonical_meaning": null,
@@ -4142,7 +4142,7 @@
     "id": 236,
     "order": "214.00000000000000000000",
     "verse": "20:5",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 184,
@@ -4164,7 +4164,7 @@
     "id": 237,
     "order": "215.00000000000000000000",
     "verse": "20:17",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 182,
@@ -4186,7 +4186,7 @@
     "id": 238,
     "order": "216.00000000000000000000",
     "verse": "20:22",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 92,
@@ -4213,7 +4213,7 @@
     "id": 239,
     "order": "217.00000000000000000000",
     "verse": "20:23",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0239",
     "canonical_meaning": null,
@@ -4229,7 +4229,7 @@
     "id": 240,
     "order": "218.00000000000000000000",
     "verse": "20:24",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0240",
     "canonical_meaning": null,
@@ -4245,7 +4245,7 @@
     "id": 241,
     "order": "219.00000000000000000000",
     "verse": "20:25",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0241",
     "canonical_meaning": null,
@@ -4261,7 +4261,7 @@
     "id": 242,
     "order": "220.00000000000000000000",
     "verse": "20:26",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0242",
     "canonical_meaning": null,
@@ -4277,7 +4277,7 @@
     "id": 243,
     "order": "221.00000000000000000000",
     "verse": "20:27",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 131,
@@ -4304,7 +4304,7 @@
     "id": 244,
     "order": "222.00000000000000000000",
     "verse": "20:28",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0244",
     "canonical_meaning": null,
@@ -4320,7 +4320,7 @@
     "id": 245,
     "order": "223.00000000000000000000",
     "verse": "21:8",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0245",
     "canonical_meaning": null,
@@ -4336,7 +4336,7 @@
     "id": 246,
     "order": "224.00000000000000000000",
     "verse": "21:9",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0246",
     "canonical_meaning": null,
@@ -4352,7 +4352,7 @@
     "id": 247,
     "order": "225.00000000000000000000",
     "verse": "21:10",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0247",
     "canonical_meaning": null,
@@ -4368,7 +4368,7 @@
     "id": 248,
     "order": "226.00000000000000000000",
     "verse": "21:11",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0248",
     "canonical_meaning": null,
@@ -4384,7 +4384,7 @@
     "id": 249,
     "order": "227.00000000000000000000",
     "verse": "21:12",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0249",
     "canonical_meaning": null,
@@ -4400,7 +4400,7 @@
     "id": 250,
     "order": "228.00000000000000000000",
     "verse": "21:13",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 93,
@@ -4422,7 +4422,7 @@
     "id": 251,
     "order": "229.00000000000000000000",
     "verse": "21:14",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 93,
@@ -4454,7 +4454,7 @@
     "id": 252,
     "order": "230.00000000000000000000",
     "verse": "21:15",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0252",
     "canonical_meaning": null,
@@ -4470,7 +4470,7 @@
     "id": 253,
     "order": "231.00000000000000000000",
     "verse": "21:16",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0253",
     "canonical_meaning": null,
@@ -4486,7 +4486,7 @@
     "id": 254,
     "order": "232.00000000000000000000",
     "verse": "21:18",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0254",
     "canonical_meaning": null,
@@ -4502,7 +4502,7 @@
     "id": 255,
     "order": "233.00000000000000000000",
     "verse": "21:33",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0255",
     "canonical_meaning": null,
@@ -4518,7 +4518,7 @@
     "id": 256,
     "order": "234.00000000000000000000",
     "verse": "21:34",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0256",
     "canonical_meaning": null,
@@ -4534,7 +4534,7 @@
     "id": 257,
     "order": "235.00000000000000000000",
     "verse": "22:12",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0257",
     "canonical_meaning": null,
@@ -4550,7 +4550,7 @@
     "id": 258,
     "order": "236.00000000000000000000",
     "verse": "22:13",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0258",
     "canonical_meaning": null,
@@ -4566,7 +4566,7 @@
     "id": 259,
     "order": "237.00000000000000000000",
     "verse": "22:14",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 179,
@@ -4588,7 +4588,7 @@
     "id": 260,
     "order": "238.00000000000000000000",
     "verse": "22:15",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0260",
     "canonical_meaning": null,
@@ -4604,7 +4604,7 @@
     "id": 261,
     "order": "239.00000000000000000000",
     "verse": "22:16",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 178,
@@ -4626,7 +4626,7 @@
     "id": 262,
     "order": "240.00000000000000000000",
     "verse": "22:17",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0262",
     "canonical_meaning": null,
@@ -4642,7 +4642,7 @@
     "id": 263,
     "order": "241.00000000000000000000",
     "verse": "22:20",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0263",
     "canonical_meaning": null,
@@ -4658,7 +4658,7 @@
     "id": 264,
     "order": "242.00000000000000000000",
     "verse": "22:25",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0264",
     "canonical_meaning": null,
@@ -4674,7 +4674,7 @@
     "id": 265,
     "order": "243.00000000000000000000",
     "verse": "22:28",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0265",
     "canonical_meaning": null,
@@ -4690,7 +4690,7 @@
     "id": 266,
     "order": "244.00000000000000000000",
     "verse": "22:30",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0266",
     "canonical_meaning": null,
@@ -4706,7 +4706,7 @@
     "id": 267,
     "order": "245.00000000000000000000",
     "verse": "23:3",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 290,
@@ -4743,7 +4743,7 @@
     "id": 268,
     "order": "246.00000000000000000000",
     "verse": "23:4",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0268",
     "canonical_meaning": null,
@@ -4759,7 +4759,7 @@
     "id": 269,
     "order": "247.00000000000000000000",
     "verse": "23:5",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0269",
     "canonical_meaning": null,
@@ -4775,7 +4775,7 @@
     "id": 270,
     "order": "248.00000000000000000000",
     "verse": "23:8",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0270",
     "canonical_meaning": null,
@@ -4791,7 +4791,7 @@
     "id": 271,
     "order": "249.00000000000000000000",
     "verse": "23:9",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0271",
     "canonical_meaning": null,
@@ -4807,7 +4807,7 @@
     "id": 272,
     "order": "250.00000000000000000000",
     "verse": "23:10",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0272",
     "canonical_meaning": null,
@@ -4823,7 +4823,7 @@
     "id": 273,
     "order": "251.00000000000000000000",
     "verse": "23:12",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0273",
     "canonical_meaning": null,
@@ -4839,7 +4839,7 @@
     "id": 274,
     "order": "252.00000000000000000000",
     "verse": "23:13",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 177,
@@ -4861,7 +4861,7 @@
     "id": 275,
     "order": "253.00000000000000000000",
     "verse": "24:2",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0275",
     "canonical_meaning": null,
@@ -4877,7 +4877,7 @@
     "id": 276,
     "order": "254.00000000000000000000",
     "verse": "24:3",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0276",
     "canonical_meaning": null,
@@ -4893,7 +4893,7 @@
     "id": 277,
     "order": "255.00000000000000000000",
     "verse": "24:4",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0277",
     "canonical_meaning": null,
@@ -4909,7 +4909,7 @@
     "id": 278,
     "order": "256.00000000000000000000",
     "verse": "24:7",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0278",
     "canonical_meaning": null,
@@ -4925,7 +4925,7 @@
     "id": 279,
     "order": "257.00000000000000000000",
     "verse": "24:7",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0279",
     "canonical_meaning": null,
@@ -4941,7 +4941,7 @@
     "id": 280,
     "order": "258.00000000000000000000",
     "verse": "24:10",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0280",
     "canonical_meaning": null,
@@ -4957,7 +4957,7 @@
     "id": 281,
     "order": "259.00000000000000000000",
     "verse": "24:12",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 123,
@@ -4979,7 +4979,7 @@
     "id": 282,
     "order": "260.00000000000000000000",
     "verse": "24:13",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0282",
     "canonical_meaning": null,
@@ -4995,7 +4995,7 @@
     "id": 283,
     "order": "261.00000000000000000000",
     "verse": "24:15",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0283",
     "canonical_meaning": null,
@@ -5011,7 +5011,7 @@
     "id": 284,
     "order": "262.00000000000000000000",
     "verse": "24:16",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0284",
     "canonical_meaning": null,
@@ -5027,7 +5027,7 @@
     "id": 285,
     "order": "263.00000000000000000000",
     "verse": "24:18",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0285",
     "canonical_meaning": null,
@@ -5043,7 +5043,7 @@
     "id": 286,
     "order": "264.00000000000000000000",
     "verse": "24:20",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0286",
     "canonical_meaning": null,
@@ -5059,7 +5059,7 @@
     "id": 287,
     "order": "265.00000000000000000000",
     "verse": "24:22",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 176,
@@ -5081,7 +5081,7 @@
     "id": 288,
     "order": "266.00000000000000000000",
     "verse": "25:2",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 96,
@@ -5103,7 +5103,7 @@
     "id": 289,
     "order": "267.00000000000000000000",
     "verse": "25:3",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 98,
@@ -5125,7 +5125,7 @@
     "id": 290,
     "order": "268.00000000000000000000",
     "verse": "25:6",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 175,
@@ -5152,7 +5152,7 @@
     "id": 291,
     "order": "269.00000000000000000000",
     "verse": "26:6",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0291",
     "canonical_meaning": null,
@@ -5168,7 +5168,7 @@
     "id": 292,
     "order": "270.00000000000000000000",
     "verse": "26:8",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0292",
     "canonical_meaning": null,
@@ -5184,7 +5184,7 @@
     "id": 293,
     "order": "271.00000000000000000000",
     "verse": "26:9",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0293",
     "canonical_meaning": null,
@@ -5200,7 +5200,7 @@
     "id": 294,
     "order": "272.00000000000000000000",
     "verse": "26:11",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 79,
@@ -5222,7 +5222,7 @@
     "id": 295,
     "order": "273.00000000000000000000",
     "verse": "26:12",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0295",
     "canonical_meaning": null,
@@ -5238,7 +5238,7 @@
     "id": 296,
     "order": "274.00000000000000000000",
     "verse": "26:13",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0296",
     "canonical_meaning": null,
@@ -5254,7 +5254,7 @@
     "id": 297,
     "order": "275.00000000000000000000",
     "verse": "26:14",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0297",
     "canonical_meaning": null,
@@ -5270,7 +5270,7 @@
     "id": 298,
     "order": "276.00000000000000000000",
     "verse": "27:17",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0298",
     "canonical_meaning": null,
@@ -5286,7 +5286,7 @@
     "id": 299,
     "order": "277.00000000000000000000",
     "verse": "28:1",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0299",
     "canonical_meaning": null,
@@ -5302,7 +5302,7 @@
     "id": 300,
     "order": "278.00000000000000000000",
     "verse": "28:2",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0300",
     "canonical_meaning": null,
@@ -5318,7 +5318,7 @@
     "id": 301,
     "order": "279.00000000000000000000",
     "verse": "28:3",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 174,
@@ -5340,7 +5340,7 @@
     "id": 302,
     "order": "280.00000000000000000000",
     "verse": "28:4",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0302",
     "canonical_meaning": null,
@@ -5356,7 +5356,7 @@
     "id": 303,
     "order": "281.00000000000000000000",
     "verse": "28:5",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0303",
     "canonical_meaning": null,
@@ -5372,7 +5372,7 @@
     "id": 304,
     "order": "282.00000000000000000000",
     "verse": "28:6",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 120,
@@ -5394,7 +5394,7 @@
     "id": 305,
     "order": "283.00000000000000000000",
     "verse": "28:7",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 120,
@@ -5416,7 +5416,7 @@
     "id": 307,
     "order": "285.00000000000000000000",
     "verse": "28:8",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0307",
     "canonical_meaning": null,
@@ -5432,7 +5432,7 @@
     "id": 308,
     "order": "286.00000000000000000000",
     "verse": "28:9",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 91,
@@ -5454,7 +5454,7 @@
     "id": 309,
     "order": "287.00000000000000000000",
     "verse": "28:10",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 91,
@@ -5476,7 +5476,7 @@
     "id": 310,
     "order": "288.00000000000000000000",
     "verse": "28:11",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 90,
@@ -5508,7 +5508,7 @@
     "id": 311,
     "order": "289.00000000000000000000",
     "verse": "28:12",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 101,
@@ -5535,7 +5535,7 @@
     "id": 312,
     "order": "290.00000000000000000000",
     "verse": "28:13",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 101,
@@ -5567,7 +5567,7 @@
     "id": 313,
     "order": "291.00000000000000000000",
     "verse": "28:14",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 101,
@@ -5594,7 +5594,7 @@
     "id": 314,
     "order": "292.00000000000000000000",
     "verse": "28:15",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0314",
     "canonical_meaning": null,
@@ -5610,7 +5610,7 @@
     "id": 315,
     "order": "293.00000000000000000000",
     "verse": "28:16",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0315",
     "canonical_meaning": null,
@@ -5626,7 +5626,7 @@
     "id": 316,
     "order": "294.00000000000000000000",
     "verse": "28:17",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 103,
@@ -5653,7 +5653,7 @@
     "id": 317,
     "order": "295.00000000000000000000",
     "verse": "28:18",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0317",
     "canonical_meaning": null,
@@ -5669,7 +5669,7 @@
     "id": 318,
     "order": "296.00000000000000000000",
     "verse": "28:19",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0318",
     "canonical_meaning": null,
@@ -5685,7 +5685,7 @@
     "id": 319,
     "order": "297.00000000000000000000",
     "verse": "28:20",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0319",
     "canonical_meaning": null,
@@ -5701,7 +5701,7 @@
     "id": 320,
     "order": "298.00000000000000000000",
     "verse": "28:21",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 102,
@@ -5728,7 +5728,7 @@
     "id": 321,
     "order": "299.00000000000000000000",
     "verse": "28:22",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 101,
@@ -5755,7 +5755,7 @@
     "id": 322,
     "order": "300.00000000000000000000",
     "verse": "28:23",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0322",
     "canonical_meaning": null,
@@ -5771,7 +5771,7 @@
     "id": 323,
     "order": "301.00000000000000000000",
     "verse": "28:24",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0323",
     "canonical_meaning": null,
@@ -5787,7 +5787,7 @@
     "id": 324,
     "order": "302.00000000000000000000",
     "verse": "28:25",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0324",
     "canonical_meaning": null,
@@ -5803,7 +5803,7 @@
     "id": 325,
     "order": "303.00000000000000000000",
     "verse": "28:27",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0325",
     "canonical_meaning": null,
@@ -5819,7 +5819,7 @@
     "id": 326,
     "order": "304.00000000000000000000",
     "verse": "28:28",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0326",
     "canonical_meaning": null,
@@ -5835,7 +5835,7 @@
     "id": 327,
     "order": "305.00000000000000000000",
     "verse": "29:2",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0327",
     "canonical_meaning": null,
@@ -5851,7 +5851,7 @@
     "id": 328,
     "order": "306.00000000000000000000",
     "verse": "29:3",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0328",
     "canonical_meaning": null,
@@ -5867,7 +5867,7 @@
     "id": 329,
     "order": "307.00000000000000000000",
     "verse": "29:4",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0329",
     "canonical_meaning": null,
@@ -5883,7 +5883,7 @@
     "id": 330,
     "order": "308.00000000000000000000",
     "verse": "29:14",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 133,
@@ -5905,7 +5905,7 @@
     "id": 331,
     "order": "309.00000000000000000000",
     "verse": "29:16",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0331",
     "canonical_meaning": null,
@@ -5921,7 +5921,7 @@
     "id": 332,
     "order": "310.00000000000000000000",
     "verse": "29:17",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0332",
     "canonical_meaning": null,
@@ -5937,7 +5937,7 @@
     "id": 333,
     "order": "311.00000000000000000000",
     "verse": "29:19",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0333",
     "canonical_meaning": null,
@@ -5953,7 +5953,7 @@
     "id": 334,
     "order": "312.00000000000000000000",
     "verse": "29:23",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 169,
@@ -5975,7 +5975,7 @@
     "id": 335,
     "order": "313.00000000000000000000",
     "verse": "29:25",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0335",
     "canonical_meaning": null,
@@ -5991,7 +5991,7 @@
     "id": 336,
     "order": "314.00000000000000000000",
     "verse": "30:1",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 47,
@@ -6013,7 +6013,7 @@
     "id": 337,
     "order": "315.00000000000000000000",
     "verse": "30:3",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0337",
     "canonical_meaning": null,
@@ -6029,7 +6029,7 @@
     "id": 338,
     "order": "316.00000000000000000000",
     "verse": "30:4",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0338",
     "canonical_meaning": null,
@@ -6045,7 +6045,7 @@
     "id": 339,
     "order": "317.00000000000000000000",
     "verse": "30:5",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 79,
@@ -6067,7 +6067,7 @@
     "id": 340,
     "order": "318.00000000000000000000",
     "verse": "30:15",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0340",
     "canonical_meaning": null,
@@ -6083,7 +6083,7 @@
     "id": 341,
     "order": "319.00000000000000000000",
     "verse": "30:19",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0341",
     "canonical_meaning": null,
@@ -6099,7 +6099,7 @@
     "id": 342,
     "order": "320.00000000000000000000",
     "verse": "30:23",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 117,
@@ -6121,7 +6121,7 @@
     "id": 343,
     "order": "321.00000000000000000000",
     "verse": "30:24",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0343",
     "canonical_meaning": null,
@@ -6137,7 +6137,7 @@
     "id": 344,
     "order": "322.00000000000000000000",
     "verse": "30:25",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0344",
     "canonical_meaning": null,
@@ -6153,7 +6153,7 @@
     "id": 345,
     "order": "323.00000000000000000000",
     "verse": "31:1",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 77,
@@ -6180,7 +6180,7 @@
     "id": 346,
     "order": "324.00000000000000000000",
     "verse": "31:2",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 78,
@@ -6202,7 +6202,7 @@
     "id": 347,
     "order": "325.00000000000000000000",
     "verse": "31:10",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0347",
     "canonical_meaning": null,
@@ -6218,7 +6218,7 @@
     "id": 348,
     "order": "326.00000000000000000000",
     "verse": "31:12",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0348",
     "canonical_meaning": null,
@@ -6234,7 +6234,7 @@
     "id": 349,
     "order": "327.00000000000000000000",
     "verse": "31:14",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0349",
     "canonical_meaning": null,
@@ -6250,7 +6250,7 @@
     "id": 350,
     "order": "328.00000000000000000000",
     "verse": "31:17",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 105,
@@ -6272,7 +6272,7 @@
     "id": 351,
     "order": "329.00000000000000000000",
     "verse": "31:20",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 105,
@@ -6299,7 +6299,7 @@
     "id": 353,
     "order": "331.00000000000000000000",
     "verse": "31:32",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 106,
@@ -6321,7 +6321,7 @@
     "id": 354,
     "order": "332.00000000000000000000",
     "verse": "31:34",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0354",
     "canonical_meaning": null,
@@ -6337,7 +6337,7 @@
     "id": 355,
     "order": "333.00000000000000000000",
     "verse": "31:35",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0355",
     "canonical_meaning": null,
@@ -6353,7 +6353,7 @@
     "id": 356,
     "order": "334.00000000000000000000",
     "verse": "31:38",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 168,
@@ -6375,7 +6375,7 @@
     "id": 357,
     "order": "335.00000000000000000000",
     "verse": "31:39",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 168,
@@ -6397,7 +6397,7 @@
     "id": 358,
     "order": "336.00000000000000000000",
     "verse": "31:40",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0358",
     "canonical_meaning": null,
@@ -6413,7 +6413,7 @@
     "id": 359,
     "order": "337.00000000000000000000",
     "verse": "32:3",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0359",
     "canonical_meaning": null,
@@ -6429,7 +6429,7 @@
     "id": 360,
     "order": "338.00000000000000000000",
     "verse": "32:5",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0360",
     "canonical_meaning": null,
@@ -6445,7 +6445,7 @@
     "id": 361,
     "order": "339.00000000000000000000",
     "verse": "32:6",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 82,
@@ -6467,7 +6467,7 @@
     "id": 362,
     "order": "340.00000000000000000000",
     "verse": "32:7",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 82,
@@ -6489,7 +6489,7 @@
     "id": 363,
     "order": "341.00000000000000000000",
     "verse": "32:8",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0363",
     "canonical_meaning": null,
@@ -6505,7 +6505,7 @@
     "id": 364,
     "order": "342.00000000000000000000",
     "verse": "32:9",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0364",
     "canonical_meaning": null,
@@ -6521,7 +6521,7 @@
     "id": 365,
     "order": "343.00000000000000000000",
     "verse": "32:16",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 167,
@@ -6543,7 +6543,7 @@
     "id": 366,
     "order": "344.00000000000000000000",
     "verse": "33:3",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 166,
@@ -6565,7 +6565,7 @@
     "id": 367,
     "order": "345.00000000000000000000",
     "verse": "33:15",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 124,
@@ -6587,7 +6587,7 @@
     "id": 368,
     "order": "346.00000000000000000000",
     "verse": "33:16",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 124,
@@ -6609,7 +6609,7 @@
     "id": 369,
     "order": "347.00000000000000000000",
     "verse": "33:17",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0369",
     "canonical_meaning": null,
@@ -6625,7 +6625,7 @@
     "id": 370,
     "order": "348.00000000000000000000",
     "verse": "33:22",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 295,
@@ -6657,7 +6657,7 @@
     "id": 371,
     "order": "349.00000000000000000000",
     "verse": "33:23",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 165,
@@ -6679,7 +6679,7 @@
     "id": 373,
     "order": "351.00000000000000000000",
     "verse": "33:24",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 165,
@@ -6701,7 +6701,7 @@
     "id": 374,
     "order": "352.00000000000000000000",
     "verse": "33:25",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0374",
     "canonical_meaning": null,
@@ -6717,7 +6717,7 @@
     "id": 375,
     "order": "353.00000000000000000000",
     "verse": "33:27",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 47,
@@ -6739,7 +6739,7 @@
     "id": 376,
     "order": "354.00000000000000000000",
     "verse": "33:28",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0376",
     "canonical_meaning": null,
@@ -6755,7 +6755,7 @@
     "id": 377,
     "order": "355.00000000000000000000",
     "verse": "33:29",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 116,
@@ -6777,7 +6777,7 @@
     "id": 378,
     "order": "356.00000000000000000000",
     "verse": "33:30",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0378",
     "canonical_meaning": null,
@@ -6793,7 +6793,7 @@
     "id": 379,
     "order": "357.00000000000000000000",
     "verse": "34:10",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0379",
     "canonical_meaning": null,
@@ -6809,7 +6809,7 @@
     "id": 380,
     "order": "358.00000000000000000000",
     "verse": "34:11",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0380",
     "canonical_meaning": null,
@@ -6825,7 +6825,7 @@
     "id": 381,
     "order": "359.00000000000000000000",
     "verse": "34:19",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0381",
     "canonical_meaning": null,
@@ -6841,7 +6841,7 @@
     "id": 382,
     "order": "360.00000000000000000000",
     "verse": "34:20",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 164,
@@ -6863,7 +6863,7 @@
     "id": 383,
     "order": "361.00000000000000000000",
     "verse": "34:22",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 132,
@@ -6890,7 +6890,7 @@
     "id": 384,
     "order": "362.00000000000000000000",
     "verse": "34:24",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0384",
     "canonical_meaning": null,
@@ -6906,7 +6906,7 @@
     "id": 385,
     "order": "363.00000000000000000000",
     "verse": "34:26",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 179,
@@ -6928,7 +6928,7 @@
     "id": 387,
     "order": "365.00000000000000000000",
     "verse": "34:32",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 301,
@@ -6950,7 +6950,7 @@
     "id": 388,
     "order": "366.00000000000000000000",
     "verse": "34:33",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0388",
     "canonical_meaning": null,
@@ -6966,7 +6966,7 @@
     "id": 389,
     "order": "367.00000000000000000000",
     "verse": "35:11",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0389",
     "canonical_meaning": null,
@@ -6982,7 +6982,7 @@
     "id": 390,
     "order": "368.00000000000000000000",
     "verse": "36:2",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 108,
@@ -7004,7 +7004,7 @@
     "id": 391,
     "order": "369.00000000000000000000",
     "verse": "36:3",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0391",
     "canonical_meaning": null,
@@ -7020,7 +7020,7 @@
     "id": 392,
     "order": "370.00000000000000000000",
     "verse": "36:7",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0392",
     "canonical_meaning": null,
@@ -7036,7 +7036,7 @@
     "id": 393,
     "order": "371.00000000000000000000",
     "verse": "36:8",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0393",
     "canonical_meaning": null,
@@ -7052,7 +7052,7 @@
     "id": 394,
     "order": "372.00000000000000000000",
     "verse": "36:11",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0394",
     "canonical_meaning": null,
@@ -7068,7 +7068,7 @@
     "id": 395,
     "order": "373.00000000000000000000",
     "verse": "36:12",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0395",
     "canonical_meaning": null,
@@ -7084,7 +7084,7 @@
     "id": 396,
     "order": "374.00000000000000000000",
     "verse": "36:13",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0396",
     "canonical_meaning": null,
@@ -7100,7 +7100,7 @@
     "id": 397,
     "order": "375.00000000000000000000",
     "verse": "36:16",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0397",
     "canonical_meaning": null,
@@ -7116,7 +7116,7 @@
     "id": 398,
     "order": "376.00000000000000000000",
     "verse": "36:19",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0398",
     "canonical_meaning": null,
@@ -7132,7 +7132,7 @@
     "id": 399,
     "order": "377.00000000000000000000",
     "verse": "36:21",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 290,
@@ -7154,7 +7154,7 @@
     "id": 400,
     "order": "378.00000000000000000000",
     "verse": "36:22",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0400",
     "canonical_meaning": null,
@@ -7170,7 +7170,7 @@
     "id": 401,
     "order": "379.00000000000000000000",
     "verse": "36:27",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0401",
     "canonical_meaning": null,
@@ -7186,7 +7186,7 @@
     "id": 402,
     "order": "380.00000000000000000000",
     "verse": "36:28",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 142,
@@ -7208,7 +7208,7 @@
     "id": 403,
     "order": "381.00000000000000000000",
     "verse": "36:31",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0403",
     "canonical_meaning": null,
@@ -7224,7 +7224,7 @@
     "id": 404,
     "order": "382.00000000000000000000",
     "verse": "37:1",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0404",
     "canonical_meaning": null,
@@ -7240,7 +7240,7 @@
     "id": 405,
     "order": "383.00000000000000000000",
     "verse": "37:3",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0405",
     "canonical_meaning": null,
@@ -7256,7 +7256,7 @@
     "id": 406,
     "order": "384.00000000000000000000",
     "verse": "37:5",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0406",
     "canonical_meaning": null,
@@ -7272,7 +7272,7 @@
     "id": 407,
     "order": "385.00000000000000000000",
     "verse": "37:6",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 110,
@@ -7294,7 +7294,7 @@
     "id": 408,
     "order": "386.00000000000000000000",
     "verse": "37:7",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0408",
     "canonical_meaning": null,
@@ -7310,7 +7310,7 @@
     "id": 409,
     "order": "387.00000000000000000000",
     "verse": "37:9",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 111,
@@ -7332,7 +7332,7 @@
     "id": 410,
     "order": "388.00000000000000000000",
     "verse": "37:11",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 142,
@@ -7354,7 +7354,7 @@
     "id": 411,
     "order": "389.00000000000000000000",
     "verse": "37:15",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 141,
@@ -7376,7 +7376,7 @@
     "id": 412,
     "order": "390.00000000000000000000",
     "verse": "37:16",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0412",
     "canonical_meaning": null,
@@ -7392,7 +7392,7 @@
     "id": 413,
     "order": "391.00000000000000000000",
     "verse": "37:20",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 125,
@@ -7429,7 +7429,7 @@
     "id": 415,
     "order": "393.00000000000000000000",
     "verse": "38:1",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0415",
     "canonical_meaning": null,
@@ -7445,7 +7445,7 @@
     "id": 416,
     "order": "394.00000000000000000000",
     "verse": "38:2",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0416",
     "canonical_meaning": null,
@@ -7461,7 +7461,7 @@
     "id": 417,
     "order": "395.00000000000000000000",
     "verse": "38:3",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 138,
@@ -7488,7 +7488,7 @@
     "id": 418,
     "order": "396.00000000000000000000",
     "verse": "38:4",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0418",
     "canonical_meaning": null,
@@ -7504,7 +7504,7 @@
     "id": 419,
     "order": "397.00000000000000000000",
     "verse": "38:7",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 119,
@@ -7526,7 +7526,7 @@
     "id": 420,
     "order": "398.00000000000000000000",
     "verse": "38:8",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 137,
@@ -7548,7 +7548,7 @@
     "id": 421,
     "order": "399.00000000000000000000",
     "verse": "38:9",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 112,
@@ -7570,7 +7570,7 @@
     "id": 422,
     "order": "400.00000000000000000000",
     "verse": "38:10",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0422",
     "canonical_meaning": null,
@@ -7586,7 +7586,7 @@
     "id": 423,
     "order": "401.00000000000000000000",
     "verse": "38:11",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0423",
     "canonical_meaning": null,
@@ -7602,7 +7602,7 @@
     "id": 424,
     "order": "402.00000000000000000000",
     "verse": "38:13",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 124,
@@ -7634,7 +7634,7 @@
     "id": 425,
     "order": "403.00000000000000000000",
     "verse": "38:14",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0425",
     "canonical_meaning": null,
@@ -7650,7 +7650,7 @@
     "id": 427,
     "order": "405.00000000000000000000",
     "verse": "38:16",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0427",
     "canonical_meaning": null,
@@ -7666,7 +7666,7 @@
     "id": 428,
     "order": "406.00000000000000000000",
     "verse": "38:22",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0428",
     "canonical_meaning": null,
@@ -7682,7 +7682,7 @@
     "id": 429,
     "order": "407.00000000000000000000",
     "verse": "38:23",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0429",
     "canonical_meaning": null,
@@ -7698,7 +7698,7 @@
     "id": 431,
     "order": "409.00000000000000000000",
     "verse": "38:35",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0431",
     "canonical_meaning": null,
@@ -7714,7 +7714,7 @@
     "id": 432,
     "order": "410.00000000000000000000",
     "verse": "38:36",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0432",
     "canonical_meaning": null,
@@ -7730,7 +7730,7 @@
     "id": 433,
     "order": "411.00000000000000000000",
     "verse": "38:37",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 130,
@@ -7752,7 +7752,7 @@
     "id": 434,
     "order": "412.00000000000000000000",
     "verse": "38:38",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0434",
     "canonical_meaning": null,
@@ -7768,7 +7768,7 @@
     "id": 435,
     "order": "413.00000000000000000000",
     "verse": "38:41",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0435",
     "canonical_meaning": null,
@@ -7784,7 +7784,7 @@
     "id": 436,
     "order": "414.00000000000000000000",
     "verse": "39:5",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 72,
@@ -7806,7 +7806,7 @@
     "id": 437,
     "order": "415.00000000000000000000",
     "verse": "39:9",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0437",
     "canonical_meaning": null,
@@ -7822,7 +7822,7 @@
     "id": 438,
     "order": "416.00000000000000000000",
     "verse": "39:12",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0438",
     "canonical_meaning": null,
@@ -7838,7 +7838,7 @@
     "id": 439,
     "order": "417.00000000000000000000",
     "verse": "39:13",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 87,
@@ -7860,7 +7860,7 @@
     "id": 440,
     "order": "418.00000000000000000000",
     "verse": "39:14",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0440",
     "canonical_meaning": null,
@@ -7876,7 +7876,7 @@
     "id": 441,
     "order": "419.00000000000000000000",
     "verse": "39:15",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0441",
     "canonical_meaning": null,
@@ -7892,7 +7892,7 @@
     "id": 442,
     "order": "420.00000000000000000000",
     "verse": "39:16",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0442",
     "canonical_meaning": null,
@@ -7908,7 +7908,7 @@
     "id": 443,
     "order": "421.00000000000000000000",
     "verse": "39:17",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0443",
     "canonical_meaning": null,
@@ -7924,7 +7924,7 @@
     "id": 444,
     "order": "422.00000000000000000000",
     "verse": "39:18",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 115,
@@ -7946,7 +7946,7 @@
     "id": 445,
     "order": "423.00000000000000000000",
     "verse": "39:27",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0445",
     "canonical_meaning": null,
@@ -7962,7 +7962,7 @@
     "id": 446,
     "order": "424.00000000000000000000",
     "verse": "39:28",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0446",
     "canonical_meaning": null,
@@ -7978,7 +7978,7 @@
     "id": 447,
     "order": "425.00000000000000000000",
     "verse": "39:29",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0447",
     "canonical_meaning": null,
@@ -7994,7 +7994,7 @@
     "id": 448,
     "order": "426.00000000000000000000",
     "verse": "39:30",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [],
     "hiob_id": "hiob_verse_0448",
     "canonical_meaning": null,
@@ -8010,7 +8010,7 @@
     "id": 449,
     "order": "427.00000000000000000000",
     "verse": "41:25",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 115,
@@ -8032,7 +8032,7 @@
     "id": 450,
     "order": "428.00000000000000000000",
     "verse": "22:18",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 122,
@@ -8054,7 +8054,7 @@
     "id": 451,
     "order": "429.00000000000000000000",
     "verse": "13:21",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 200,
@@ -8076,7 +8076,7 @@
     "id": 454,
     "order": "430.00000000000000000000",
     "verse": "23:2",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 302,
@@ -8098,7 +8098,7 @@
     "id": 455,
     "order": "431.00000000000000000000",
     "verse": "40:4",
-    "quote": "",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 302,
