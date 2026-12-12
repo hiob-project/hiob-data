@@ -3,7 +3,7 @@
     "id": 1,
     "order": "1.00000000000000000000",
     "verse": "1:1",
-    "Masoretic Text": "אִ֛ישׁ הָיָ֥ה בְאֶֽרֶץ־ע֖וּץ אִיּ֣וֹב שְׁמ֑וֹ וְהָיָ֣ה ׀ הָאִ֣ישׁ הַה֗וּא תָּ֧ם וְיָשָׁ֛ר וִירֵ֥א אֱלֹהִ֖ים וְסָ֥ר מֵרָֽע׃",
+    "Masoretic Text": "",
     "passages": [
       {
         "id": 4,
@@ -19,7 +19,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "2": {
     "id": 2,
@@ -41,7 +42,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "3": {
     "id": 3,
@@ -63,7 +65,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "4": {
     "id": 4,
@@ -85,7 +88,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "5": {
     "id": 5,
@@ -107,7 +111,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "6": {
     "id": 6,
@@ -139,7 +144,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "7": {
     "id": 7,
@@ -161,7 +167,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "8": {
     "id": 8,
@@ -183,7 +190,8 @@
         "value": "Zophar",
         "color": "orange"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "9": {
     "id": 9,
@@ -205,7 +213,8 @@
         "value": "Zophar",
         "color": "orange"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "10": {
     "id": 10,
@@ -227,7 +236,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "11": {
     "id": 11,
@@ -254,7 +264,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "12": {
     "id": 12,
@@ -281,7 +292,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "13": {
     "id": 13,
@@ -333,7 +345,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "36": {
     "id": 36,
@@ -355,7 +368,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "37": {
     "id": 37,
@@ -377,7 +391,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "38": {
     "id": 38,
@@ -409,7 +424,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "39": {
     "id": 39,
@@ -441,7 +457,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "40": {
     "id": 40,
@@ -463,7 +480,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "41": {
     "id": 41,
@@ -485,7 +503,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "42": {
     "id": 42,
@@ -507,7 +526,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "43": {
     "id": 43,
@@ -554,7 +574,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "44": {
     "id": 44,
@@ -576,7 +597,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "45": {
     "id": 45,
@@ -603,7 +625,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "46": {
     "id": 46,
@@ -645,7 +668,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "47": {
     "id": 47,
@@ -672,7 +696,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "48": {
     "id": 48,
@@ -699,7 +724,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "49": {
     "id": 49,
@@ -721,7 +747,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "50": {
     "id": 50,
@@ -743,7 +770,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "51": {
     "id": 51,
@@ -765,7 +793,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "52": {
     "id": 52,
@@ -787,7 +816,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "53": {
     "id": 53,
@@ -809,7 +839,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "54": {
     "id": 54,
@@ -825,7 +856,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "55": {
     "id": 55,
@@ -847,7 +879,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "56": {
     "id": 56,
@@ -869,7 +902,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "57": {
     "id": 57,
@@ -890,7 +924,8 @@
         "value": "Satan",
         "color": "light-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "58": {
     "id": 58,
@@ -917,7 +952,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "59": {
     "id": 59,
@@ -939,7 +975,8 @@
         "value": "Satan",
         "color": "light-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "60": {
     "id": 60,
@@ -955,7 +992,8 @@
         "value": "Satan",
         "color": "light-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "61": {
     "id": 61,
@@ -971,7 +1009,8 @@
         "value": "Satan",
         "color": "light-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "62": {
     "id": 62,
@@ -987,7 +1026,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "63": {
     "id": 63,
@@ -1003,7 +1043,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "64": {
     "id": 64,
@@ -1019,7 +1060,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "65": {
     "id": 65,
@@ -1035,7 +1077,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "66": {
     "id": 66,
@@ -1051,7 +1094,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "67": {
     "id": 67,
@@ -1088,7 +1132,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "69": {
     "id": 69,
@@ -1110,7 +1155,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "71": {
     "id": 71,
@@ -1132,7 +1178,8 @@
         "value": "Satan",
         "color": "light-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "72": {
     "id": 72,
@@ -1148,7 +1195,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "452": {
     "id": 452,
@@ -1170,7 +1218,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "73": {
     "id": 73,
@@ -1186,7 +1235,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "74": {
     "id": 74,
@@ -1202,7 +1252,8 @@
         "value": "Job's Wife",
         "color": "orange"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "75": {
     "id": 75,
@@ -1224,7 +1275,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "76": {
     "id": 76,
@@ -1240,7 +1292,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "77": {
     "id": 77,
@@ -1256,7 +1309,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "78": {
     "id": 78,
@@ -1278,7 +1332,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "79": {
     "id": 79,
@@ -1300,7 +1355,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "81": {
     "id": 81,
@@ -1332,7 +1388,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "82": {
     "id": 82,
@@ -1348,7 +1405,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "83": {
     "id": 83,
@@ -1364,7 +1422,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "84": {
     "id": 84,
@@ -1386,7 +1445,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "85": {
     "id": 85,
@@ -1413,7 +1473,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "86": {
     "id": 86,
@@ -1429,7 +1490,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "87": {
     "id": 87,
@@ -1451,7 +1513,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "88": {
     "id": 88,
@@ -1478,7 +1541,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "89": {
     "id": 89,
@@ -1500,7 +1564,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "90": {
     "id": 90,
@@ -1522,7 +1587,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "91": {
     "id": 91,
@@ -1538,7 +1604,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "92": {
     "id": 92,
@@ -1554,7 +1621,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "93": {
     "id": 93,
@@ -1570,7 +1638,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "94": {
     "id": 94,
@@ -1586,7 +1655,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "95": {
     "id": 95,
@@ -1602,7 +1672,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "96": {
     "id": 96,
@@ -1618,7 +1689,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "97": {
     "id": 97,
@@ -1634,7 +1706,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "98": {
     "id": 98,
@@ -1650,7 +1723,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "99": {
     "id": 99,
@@ -1672,7 +1746,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "100": {
     "id": 100,
@@ -1688,7 +1763,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "101": {
     "id": 101,
@@ -1710,7 +1786,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "102": {
     "id": 102,
@@ -1732,7 +1809,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "103": {
     "id": 103,
@@ -1759,7 +1837,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "104": {
     "id": 104,
@@ -1775,7 +1854,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "105": {
     "id": 105,
@@ -1791,7 +1871,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "106": {
     "id": 106,
@@ -1807,7 +1888,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "107": {
     "id": 107,
@@ -1844,7 +1926,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "108": {
     "id": 108,
@@ -1866,7 +1949,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "109": {
     "id": 109,
@@ -1888,7 +1972,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "110": {
     "id": 110,
@@ -1910,7 +1995,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "111": {
     "id": 111,
@@ -1926,7 +2012,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "112": {
     "id": 112,
@@ -1942,7 +2029,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "113": {
     "id": 113,
@@ -1964,7 +2052,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "114": {
     "id": 114,
@@ -1980,7 +2069,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "115": {
     "id": 115,
@@ -1996,7 +2086,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "116": {
     "id": 116,
@@ -2012,7 +2103,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "117": {
     "id": 117,
@@ -2034,7 +2126,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "118": {
     "id": 118,
@@ -2050,7 +2143,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "119": {
     "id": 119,
@@ -2066,7 +2160,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "120": {
     "id": 120,
@@ -2082,7 +2177,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "121": {
     "id": 121,
@@ -2104,7 +2200,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "122": {
     "id": 122,
@@ -2136,7 +2233,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "123": {
     "id": 123,
@@ -2152,7 +2250,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "124": {
     "id": 124,
@@ -2174,7 +2273,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "125": {
     "id": 125,
@@ -2196,7 +2296,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "126": {
     "id": 126,
@@ -2218,7 +2319,8 @@
         "value": "Bildad",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "127": {
     "id": 127,
@@ -2234,7 +2336,8 @@
         "value": "Bildad",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "128": {
     "id": 128,
@@ -2250,7 +2353,8 @@
         "value": "Bildad",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "129": {
     "id": 129,
@@ -2266,7 +2370,8 @@
         "value": "Bildad",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "130": {
     "id": 130,
@@ -2282,7 +2387,8 @@
         "value": "Bildad",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "131": {
     "id": 131,
@@ -2298,7 +2404,8 @@
         "value": "Bildad",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "132": {
     "id": 132,
@@ -2320,7 +2427,8 @@
         "value": "Bildad",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "133": {
     "id": 133,
@@ -2336,7 +2444,8 @@
         "value": "Bildad",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "134": {
     "id": 134,
@@ -2352,7 +2461,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "135": {
     "id": 135,
@@ -2379,7 +2489,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "136": {
     "id": 136,
@@ -2401,7 +2512,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "137": {
     "id": 137,
@@ -2417,7 +2529,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "138": {
     "id": 138,
@@ -2439,7 +2552,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "139": {
     "id": 139,
@@ -2461,7 +2575,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "140": {
     "id": 140,
@@ -2493,7 +2608,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "141": {
     "id": 141,
@@ -2509,7 +2625,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "142": {
     "id": 142,
@@ -2531,7 +2648,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "144": {
     "id": 144,
@@ -2547,7 +2665,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "145": {
     "id": 145,
@@ -2569,7 +2688,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "147": {
     "id": 147,
@@ -2585,7 +2705,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "148": {
     "id": 148,
@@ -2607,7 +2728,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "149": {
     "id": 149,
@@ -2629,7 +2751,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "150": {
     "id": 150,
@@ -2656,7 +2779,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "151": {
     "id": 151,
@@ -2683,7 +2807,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "152": {
     "id": 152,
@@ -2705,7 +2830,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "153": {
     "id": 153,
@@ -2727,7 +2853,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "154": {
     "id": 154,
@@ -2749,7 +2876,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "155": {
     "id": 155,
@@ -2765,7 +2893,8 @@
         "value": "Zophar",
         "color": "orange"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "156": {
     "id": 156,
@@ -2781,7 +2910,8 @@
         "value": "Zophar",
         "color": "orange"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "157": {
     "id": 157,
@@ -2797,7 +2927,8 @@
         "value": "Zophar",
         "color": "orange"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "158": {
     "id": 158,
@@ -2824,7 +2955,8 @@
         "value": "Zophar",
         "color": "orange"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "159": {
     "id": 159,
@@ -2851,7 +2983,8 @@
         "value": "Zophar",
         "color": "orange"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "160": {
     "id": 160,
@@ -2893,7 +3026,8 @@
         "value": "Zophar",
         "color": "orange"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "161": {
     "id": 161,
@@ -2915,7 +3049,8 @@
         "value": "Zophar",
         "color": "orange"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "162": {
     "id": 162,
@@ -2937,7 +3072,8 @@
         "value": "Zophar",
         "color": "orange"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "163": {
     "id": 163,
@@ -2953,7 +3089,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "164": {
     "id": 164,
@@ -2975,7 +3112,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "165": {
     "id": 165,
@@ -2997,7 +3135,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "166": {
     "id": 166,
@@ -3013,7 +3152,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "167": {
     "id": 167,
@@ -3029,7 +3169,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "168": {
     "id": 168,
@@ -3045,7 +3186,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "169": {
     "id": 169,
@@ -3061,7 +3203,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "171": {
     "id": 171,
@@ -3077,7 +3220,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "172": {
     "id": 172,
@@ -3093,7 +3237,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "173": {
     "id": 173,
@@ -3109,7 +3254,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "174": {
     "id": 174,
@@ -3131,7 +3277,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "175": {
     "id": 175,
@@ -3153,7 +3300,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "176": {
     "id": 176,
@@ -3169,7 +3317,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "177": {
     "id": 177,
@@ -3185,7 +3334,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "178": {
     "id": 178,
@@ -3201,7 +3351,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "180": {
     "id": 180,
@@ -3217,7 +3368,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "182": {
     "id": 182,
@@ -3239,7 +3391,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "183": {
     "id": 183,
@@ -3255,7 +3408,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "184": {
     "id": 184,
@@ -3277,7 +3431,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "185": {
     "id": 185,
@@ -3299,7 +3454,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "186": {
     "id": 186,
@@ -3331,7 +3487,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "187": {
     "id": 187,
@@ -3347,7 +3504,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "188": {
     "id": 188,
@@ -3363,7 +3521,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "189": {
     "id": 189,
@@ -3385,7 +3544,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "190": {
     "id": 190,
@@ -3407,7 +3567,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "191": {
     "id": 191,
@@ -3429,7 +3590,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "192": {
     "id": 192,
@@ -3451,7 +3613,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "193": {
     "id": 193,
@@ -3467,7 +3630,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "194": {
     "id": 194,
@@ -3489,7 +3653,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "195": {
     "id": 195,
@@ -3505,7 +3670,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "196": {
     "id": 196,
@@ -3527,7 +3693,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "197": {
     "id": 197,
@@ -3549,7 +3716,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "199": {
     "id": 199,
@@ -3571,7 +3739,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "200": {
     "id": 200,
@@ -3587,7 +3756,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "201": {
     "id": 201,
@@ -3603,7 +3773,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "202": {
     "id": 202,
@@ -3625,7 +3796,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "203": {
     "id": 203,
@@ -3641,7 +3813,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "204": {
     "id": 204,
@@ -3657,7 +3830,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "205": {
     "id": 205,
@@ -3684,7 +3858,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "209": {
     "id": 209,
@@ -3700,7 +3875,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "210": {
     "id": 210,
@@ -3716,7 +3892,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "211": {
     "id": 211,
@@ -3738,7 +3915,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "212": {
     "id": 212,
@@ -3754,7 +3932,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "213": {
     "id": 213,
@@ -3770,7 +3949,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "214": {
     "id": 214,
@@ -3786,7 +3966,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "215": {
     "id": 215,
@@ -3802,7 +3983,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "216": {
     "id": 216,
@@ -3818,7 +4000,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "217": {
     "id": 217,
@@ -3834,7 +4017,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "218": {
     "id": 218,
@@ -3850,7 +4034,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "219": {
     "id": 219,
@@ -3866,7 +4051,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "220": {
     "id": 220,
@@ -3882,7 +4068,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "221": {
     "id": 221,
@@ -3898,7 +4085,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "222": {
     "id": 222,
@@ -3920,7 +4108,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "224": {
     "id": 224,
@@ -3942,7 +4131,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "225": {
     "id": 225,
@@ -3964,7 +4154,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "226": {
     "id": 226,
@@ -3980,7 +4171,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "227": {
     "id": 227,
@@ -4002,7 +4194,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "228": {
     "id": 228,
@@ -4018,7 +4211,8 @@
         "value": "Bildad",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "229": {
     "id": 229,
@@ -4034,7 +4228,8 @@
         "value": "Bildad",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "230": {
     "id": 230,
@@ -4050,7 +4245,8 @@
         "value": "Bildad",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "231": {
     "id": 231,
@@ -4066,7 +4262,8 @@
         "value": "Bildad",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "232": {
     "id": 232,
@@ -4088,7 +4285,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "233": {
     "id": 233,
@@ -4104,7 +4302,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "234": {
     "id": 234,
@@ -4120,7 +4319,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "235": {
     "id": 235,
@@ -4136,7 +4336,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "236": {
     "id": 236,
@@ -4158,7 +4359,8 @@
         "value": "Zophar",
         "color": "orange"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "237": {
     "id": 237,
@@ -4180,7 +4382,8 @@
         "value": "Zophar",
         "color": "orange"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "238": {
     "id": 238,
@@ -4207,7 +4410,8 @@
         "value": "Zophar",
         "color": "orange"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "239": {
     "id": 239,
@@ -4223,7 +4427,8 @@
         "value": "Zophar",
         "color": "orange"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "240": {
     "id": 240,
@@ -4239,7 +4444,8 @@
         "value": "Zophar",
         "color": "orange"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "241": {
     "id": 241,
@@ -4255,7 +4461,8 @@
         "value": "Zophar",
         "color": "orange"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "242": {
     "id": 242,
@@ -4271,7 +4478,8 @@
         "value": "Zophar",
         "color": "orange"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "243": {
     "id": 243,
@@ -4298,7 +4506,8 @@
         "value": "Zophar",
         "color": "orange"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "244": {
     "id": 244,
@@ -4314,7 +4523,8 @@
         "value": "Zophar",
         "color": "orange"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "245": {
     "id": 245,
@@ -4330,7 +4540,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "246": {
     "id": 246,
@@ -4346,7 +4557,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "247": {
     "id": 247,
@@ -4362,7 +4574,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "248": {
     "id": 248,
@@ -4378,7 +4591,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "249": {
     "id": 249,
@@ -4394,7 +4608,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "250": {
     "id": 250,
@@ -4416,7 +4631,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "251": {
     "id": 251,
@@ -4448,7 +4664,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "252": {
     "id": 252,
@@ -4464,7 +4681,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "253": {
     "id": 253,
@@ -4480,7 +4698,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "254": {
     "id": 254,
@@ -4496,7 +4715,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "255": {
     "id": 255,
@@ -4512,7 +4732,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "256": {
     "id": 256,
@@ -4528,7 +4749,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "257": {
     "id": 257,
@@ -4544,7 +4766,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "258": {
     "id": 258,
@@ -4560,7 +4783,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "259": {
     "id": 259,
@@ -4582,7 +4806,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "260": {
     "id": 260,
@@ -4598,7 +4823,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "261": {
     "id": 261,
@@ -4620,7 +4846,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "262": {
     "id": 262,
@@ -4636,7 +4863,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "263": {
     "id": 263,
@@ -4652,7 +4880,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "264": {
     "id": 264,
@@ -4668,7 +4897,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "265": {
     "id": 265,
@@ -4684,7 +4914,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "266": {
     "id": 266,
@@ -4700,7 +4931,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "267": {
     "id": 267,
@@ -4737,7 +4969,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "268": {
     "id": 268,
@@ -4753,7 +4986,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "269": {
     "id": 269,
@@ -4769,7 +5003,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "270": {
     "id": 270,
@@ -4785,7 +5020,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "271": {
     "id": 271,
@@ -4801,7 +5037,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "272": {
     "id": 272,
@@ -4817,7 +5054,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "273": {
     "id": 273,
@@ -4833,7 +5071,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "274": {
     "id": 274,
@@ -4855,7 +5094,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "275": {
     "id": 275,
@@ -4871,7 +5111,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "276": {
     "id": 276,
@@ -4887,7 +5128,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "277": {
     "id": 277,
@@ -4903,7 +5145,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "278": {
     "id": 278,
@@ -4919,7 +5162,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "279": {
     "id": 279,
@@ -4935,7 +5179,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "280": {
     "id": 280,
@@ -4951,7 +5196,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "281": {
     "id": 281,
@@ -4973,7 +5219,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "282": {
     "id": 282,
@@ -4989,7 +5236,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "283": {
     "id": 283,
@@ -5005,7 +5253,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "284": {
     "id": 284,
@@ -5021,7 +5270,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "285": {
     "id": 285,
@@ -5037,7 +5287,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "286": {
     "id": 286,
@@ -5053,7 +5304,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "287": {
     "id": 287,
@@ -5075,7 +5327,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "288": {
     "id": 288,
@@ -5097,7 +5350,8 @@
         "value": "Bildad",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "289": {
     "id": 289,
@@ -5119,7 +5373,8 @@
         "value": "Bildad",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "290": {
     "id": 290,
@@ -5146,7 +5401,8 @@
         "value": "Bildad",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "291": {
     "id": 291,
@@ -5162,7 +5418,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "292": {
     "id": 292,
@@ -5178,7 +5435,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "293": {
     "id": 293,
@@ -5194,7 +5452,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "294": {
     "id": 294,
@@ -5216,7 +5475,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "295": {
     "id": 295,
@@ -5232,7 +5492,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "296": {
     "id": 296,
@@ -5248,7 +5509,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "297": {
     "id": 297,
@@ -5264,7 +5526,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "298": {
     "id": 298,
@@ -5280,7 +5543,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "299": {
     "id": 299,
@@ -5296,7 +5560,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "300": {
     "id": 300,
@@ -5312,7 +5577,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "301": {
     "id": 301,
@@ -5334,7 +5600,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "302": {
     "id": 302,
@@ -5350,7 +5617,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "303": {
     "id": 303,
@@ -5366,7 +5634,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "304": {
     "id": 304,
@@ -5388,7 +5657,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "305": {
     "id": 305,
@@ -5410,7 +5680,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "307": {
     "id": 307,
@@ -5426,7 +5697,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "308": {
     "id": 308,
@@ -5448,7 +5720,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "309": {
     "id": 309,
@@ -5470,7 +5743,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "310": {
     "id": 310,
@@ -5502,7 +5776,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "311": {
     "id": 311,
@@ -5529,7 +5804,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "312": {
     "id": 312,
@@ -5561,7 +5837,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "313": {
     "id": 313,
@@ -5588,7 +5865,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "314": {
     "id": 314,
@@ -5604,7 +5882,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "315": {
     "id": 315,
@@ -5620,7 +5899,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "316": {
     "id": 316,
@@ -5647,7 +5927,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "317": {
     "id": 317,
@@ -5663,7 +5944,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "318": {
     "id": 318,
@@ -5679,7 +5961,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "319": {
     "id": 319,
@@ -5695,7 +5978,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "320": {
     "id": 320,
@@ -5722,7 +6006,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "321": {
     "id": 321,
@@ -5749,7 +6034,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "322": {
     "id": 322,
@@ -5765,7 +6051,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "323": {
     "id": 323,
@@ -5781,7 +6068,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "324": {
     "id": 324,
@@ -5797,7 +6085,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "325": {
     "id": 325,
@@ -5813,7 +6102,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "326": {
     "id": 326,
@@ -5829,7 +6119,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "327": {
     "id": 327,
@@ -5845,7 +6136,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "328": {
     "id": 328,
@@ -5861,7 +6153,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "329": {
     "id": 329,
@@ -5877,7 +6170,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "330": {
     "id": 330,
@@ -5899,7 +6193,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "331": {
     "id": 331,
@@ -5915,7 +6210,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "332": {
     "id": 332,
@@ -5931,7 +6227,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "333": {
     "id": 333,
@@ -5947,7 +6244,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "334": {
     "id": 334,
@@ -5969,7 +6267,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "335": {
     "id": 335,
@@ -5985,7 +6284,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "336": {
     "id": 336,
@@ -6007,7 +6307,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "337": {
     "id": 337,
@@ -6023,7 +6324,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "338": {
     "id": 338,
@@ -6039,7 +6341,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "339": {
     "id": 339,
@@ -6061,7 +6364,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "340": {
     "id": 340,
@@ -6077,7 +6381,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "341": {
     "id": 341,
@@ -6093,7 +6398,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "342": {
     "id": 342,
@@ -6115,7 +6421,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "343": {
     "id": 343,
@@ -6131,7 +6438,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "344": {
     "id": 344,
@@ -6147,7 +6455,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "345": {
     "id": 345,
@@ -6174,7 +6483,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "346": {
     "id": 346,
@@ -6196,7 +6506,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "347": {
     "id": 347,
@@ -6212,7 +6523,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "348": {
     "id": 348,
@@ -6228,7 +6540,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "349": {
     "id": 349,
@@ -6244,7 +6557,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "350": {
     "id": 350,
@@ -6266,7 +6580,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "351": {
     "id": 351,
@@ -6293,7 +6608,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "353": {
     "id": 353,
@@ -6315,7 +6631,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "354": {
     "id": 354,
@@ -6331,7 +6648,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "355": {
     "id": 355,
@@ -6347,7 +6665,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "356": {
     "id": 356,
@@ -6369,7 +6688,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "357": {
     "id": 357,
@@ -6391,7 +6711,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "358": {
     "id": 358,
@@ -6407,7 +6728,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "359": {
     "id": 359,
@@ -6423,7 +6745,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "360": {
     "id": 360,
@@ -6439,7 +6762,8 @@
         "value": "Narrator",
         "color": "light-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "361": {
     "id": 361,
@@ -6461,7 +6785,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "362": {
     "id": 362,
@@ -6483,7 +6808,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "363": {
     "id": 363,
@@ -6499,7 +6825,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "364": {
     "id": 364,
@@ -6515,7 +6842,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "365": {
     "id": 365,
@@ -6537,7 +6865,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "366": {
     "id": 366,
@@ -6559,7 +6888,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "367": {
     "id": 367,
@@ -6581,7 +6911,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "368": {
     "id": 368,
@@ -6603,7 +6934,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "369": {
     "id": 369,
@@ -6619,7 +6951,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "370": {
     "id": 370,
@@ -6651,7 +6984,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "371": {
     "id": 371,
@@ -6673,7 +7007,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "373": {
     "id": 373,
@@ -6695,7 +7030,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "374": {
     "id": 374,
@@ -6711,7 +7047,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "375": {
     "id": 375,
@@ -6733,7 +7070,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "376": {
     "id": 376,
@@ -6749,7 +7087,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "377": {
     "id": 377,
@@ -6771,7 +7110,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "378": {
     "id": 378,
@@ -6787,7 +7127,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "379": {
     "id": 379,
@@ -6803,7 +7144,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "380": {
     "id": 380,
@@ -6819,7 +7161,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "381": {
     "id": 381,
@@ -6835,7 +7178,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "382": {
     "id": 382,
@@ -6857,7 +7201,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "383": {
     "id": 383,
@@ -6884,7 +7229,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "384": {
     "id": 384,
@@ -6900,7 +7246,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "385": {
     "id": 385,
@@ -6922,7 +7269,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "387": {
     "id": 387,
@@ -6944,7 +7292,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "388": {
     "id": 388,
@@ -6960,7 +7309,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "389": {
     "id": 389,
@@ -6976,7 +7326,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "390": {
     "id": 390,
@@ -6998,7 +7349,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "391": {
     "id": 391,
@@ -7014,7 +7366,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "392": {
     "id": 392,
@@ -7030,7 +7383,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "393": {
     "id": 393,
@@ -7046,7 +7400,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "394": {
     "id": 394,
@@ -7062,7 +7417,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "395": {
     "id": 395,
@@ -7078,7 +7434,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "396": {
     "id": 396,
@@ -7094,7 +7451,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "397": {
     "id": 397,
@@ -7110,7 +7468,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "398": {
     "id": 398,
@@ -7126,7 +7485,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "399": {
     "id": 399,
@@ -7148,7 +7508,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "400": {
     "id": 400,
@@ -7164,7 +7525,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "401": {
     "id": 401,
@@ -7180,7 +7542,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "402": {
     "id": 402,
@@ -7202,7 +7565,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "403": {
     "id": 403,
@@ -7218,7 +7582,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "404": {
     "id": 404,
@@ -7234,7 +7599,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "405": {
     "id": 405,
@@ -7250,7 +7616,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "406": {
     "id": 406,
@@ -7266,7 +7633,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "407": {
     "id": 407,
@@ -7288,7 +7656,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "408": {
     "id": 408,
@@ -7304,7 +7673,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "409": {
     "id": 409,
@@ -7326,7 +7696,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "410": {
     "id": 410,
@@ -7348,7 +7719,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "411": {
     "id": 411,
@@ -7370,7 +7742,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "412": {
     "id": 412,
@@ -7386,7 +7759,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "413": {
     "id": 413,
@@ -7423,7 +7797,8 @@
         "value": "Elihu",
         "color": "blue"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "415": {
     "id": 415,
@@ -7439,7 +7814,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "416": {
     "id": 416,
@@ -7455,7 +7831,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "417": {
     "id": 417,
@@ -7482,7 +7859,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "418": {
     "id": 418,
@@ -7498,7 +7876,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "419": {
     "id": 419,
@@ -7520,7 +7899,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "420": {
     "id": 420,
@@ -7542,7 +7922,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "421": {
     "id": 421,
@@ -7564,7 +7945,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "422": {
     "id": 422,
@@ -7580,7 +7962,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "423": {
     "id": 423,
@@ -7596,7 +7979,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "424": {
     "id": 424,
@@ -7628,7 +8012,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "425": {
     "id": 425,
@@ -7644,7 +8029,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "427": {
     "id": 427,
@@ -7660,7 +8046,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "428": {
     "id": 428,
@@ -7676,7 +8063,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "429": {
     "id": 429,
@@ -7692,7 +8080,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "431": {
     "id": 431,
@@ -7708,7 +8097,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "432": {
     "id": 432,
@@ -7724,7 +8114,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "433": {
     "id": 433,
@@ -7746,7 +8137,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "434": {
     "id": 434,
@@ -7762,7 +8154,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "435": {
     "id": 435,
@@ -7778,7 +8171,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "436": {
     "id": 436,
@@ -7800,7 +8194,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "437": {
     "id": 437,
@@ -7816,7 +8211,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "438": {
     "id": 438,
@@ -7832,7 +8228,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "439": {
     "id": 439,
@@ -7854,7 +8251,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "440": {
     "id": 440,
@@ -7870,7 +8268,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "441": {
     "id": 441,
@@ -7886,7 +8285,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "442": {
     "id": 442,
@@ -7902,7 +8302,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "443": {
     "id": 443,
@@ -7918,7 +8319,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "444": {
     "id": 444,
@@ -7940,7 +8342,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "445": {
     "id": 445,
@@ -7956,7 +8359,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "446": {
     "id": 446,
@@ -7972,7 +8376,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "447": {
     "id": 447,
@@ -7988,7 +8393,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "448": {
     "id": 448,
@@ -8004,7 +8410,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "449": {
     "id": 449,
@@ -8026,7 +8433,8 @@
         "value": "God",
         "color": "muted-cyan"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "450": {
     "id": 450,
@@ -8048,7 +8456,8 @@
         "value": "Eliphaz",
         "color": "darker-pink"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "451": {
     "id": 451,
@@ -8070,7 +8479,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "454": {
     "id": 454,
@@ -8092,7 +8502,8 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   },
   "455": {
     "id": 455,
@@ -8114,6 +8525,7 @@
         "value": "Job",
         "color": "dark-purple"
       }
-    ]
+    ],
+    "Verse Link": []
   }
 }
